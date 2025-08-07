@@ -1,12 +1,63 @@
-# React + Vite
+# 🍕 Pizzería Mamma Mía - Hito 5 React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyecto web desarrollado en React como parte del Hito 5 del curso de Desarrollo Frontend. Simula una tienda de pizzas con funcionalidades de registro, login, visualización de productos y carrito de compras.
 
-Currently, two official plugins are available:
+## 🚀 Características Principales
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* 🌐 Navegación entre páginas con React Router
+* 🔐 Registro y Login de usuarios (simulados)
+* 🛒 Carrito de compras en ventana modal
+* 💳 Proceso de pago simulado con mensaje de confirmación
+* 📦 Página de detalles por producto (vista dinámica)
+* 💅 Estilizado con CSS moderno y Bootstrap
+* 🦖 Página de error 404 personalizada con animación `.lottie`
 
-## Expanding the ESLint configuration
+## 📁 Estructura del Proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── assets/              # Imágenes y recursos multimedia
+├── components/          # Componentes reutilizables (Navbar, CartModal)
+├── pages/               # Páginas principales (Home, Login, Register, etc.)
+├── data/                # Archivo de datos (pizzas.js)
+├── App.jsx              # Componente principal con rutas
+├── main.jsx             # Punto de entrada
+└── vite.config.js       # Configuración de Vite
+```
+
+## 🛠️ Instalación y Uso
+
+1. **Clona el repositorio:**
+
+```bash
+git clone https://github.com/wiimri/hito-5-react.git
+cd hito-5-react
+```
+
+2. **Instala las dependencias:**
+
+```bash
+npm install
+```
+
+3. **Inicia el servidor de desarrollo:**
+
+```bash
+npm run dev
+```
+
+4. Accede a la app en `http://localhost:5173`
+
+## 📌 Tecnologías Utilizadas
+
+* [React](https://react.dev/)
+* [React Router DOM](https://reactrouter.com/)
+* [Bootstrap](https://getbootstrap.com/)
+* [FontAwesome](https://fontawesome.com/)
+* [Vite](https://vitejs.dev/)
+
+## 👨‍💼 Autor
+
+**Williams Arias Quilodrán**
+Ingeniero Industrial y Administracion | Estudiante de Ingeniería en Redes y Comunicación (2do año) | Desarrollador FullStack Javascript (Cursando en DesafioLatam) 
+🔗 GitHub: [@wiimri](https://github.com/wiimri)
